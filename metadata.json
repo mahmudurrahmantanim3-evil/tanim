@@ -1,0 +1,8 @@
+{
+  "name": "Lumina Study Planner",
+  "description": "A mobile-first, AI-powered study companion featuring Pomodoro timers, goal tracking, and social accountability.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
